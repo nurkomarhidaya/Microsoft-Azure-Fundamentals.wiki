@@ -68,5 +68,23 @@ Dengan menetapkan jejak tata kelola yang baik sejak dini, Anda dapat menjaga jej
 
 # Jelaskan manfaat kemudahan pengelolaan di cloud
 
+Manfaat utama komputasi awan adalah opsi kemudahan pengelolaan. Ada dua jenis kemudahan pengelolaan untuk komputasi awan yang akan Anda pelajari dalam seri ini, dan keduanya merupakan manfaat yang sangat baik.
+
+## Manajemen cloud
+
+Manajemen cloud berbicara tentang mengelola sumber daya cloud Anda. Di cloud, Anda dapat:
+
+* Menskalakan penyebaran sumber daya secara otomatis berdasarkan kebutuhan.
+* Sebarkan sumber daya berdasarkan templat yang telah dikonfigurasi sebelumnya, menghilangkan kebutuhan akan konfigurasi manual.
+* Pantau kesehatan sumber daya dan ganti sumber daya yang gagal secara otomatis.
+* Terima pemberitahuan otomatis berdasarkan metrik yang dikonfigurasi, sehingga Anda mengetahui kinerja secara real time.
+
+## Manajemen di cloud
+
+Manajemen di cloud berbicara tentang bagaimana Anda dapat mengelola lingkungan dan sumber daya cloud Anda. Anda dapat mengelolanya:
+* Melalui portal web.
+* Menggunakan antarmuka baris perintah.
+* Menggunakan API.
+* Menggunakan PowerShell.
 
 
