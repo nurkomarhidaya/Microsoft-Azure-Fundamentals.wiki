@@ -87,4 +87,22 @@ Manajemen di cloud berbicara tentang bagaimana Anda dapat mengelola lingkungan d
 * Menggunakan API.
 * Menggunakan PowerShell.
 
+![image](https://github.com/user-attachments/assets/e882a284-e8af-4190-8dd3-c746b8e83214)
+
+## Ringkasan
+
+Dalam modul ini, Anda belajar tentang beberapa manfaat beroperasi di cloud. Anda belajar tentang ketersediaan dan keandalan yang tinggi, dan cara kerjanya untuk menjaga aplikasi Anda tetap berjalan. Anda juga belajar tentang bagaimana cloud dapat menyediakan lingkungan yang lebih aman. Akhirnya, Anda mengetahui bahwa cloud menyediakan lingkungan yang sangat mudah dikelola untuk sumber daya Anda.
+
+## Tujuan pembelajaran
+Anda sekarang seharusnya dapat:
+
+* Jelaskan manfaat ketersediaan tinggi dan skalabilitas di cloud.
+* Jelaskan manfaat keandalan dan prediktabilitas di cloud.
+* Jelaskan manfaat keamanan dan tata kelola di cloud.
+* Jelaskan manfaat kemudahan pengelolaan di cloud.
+
+## Sumber daya tambahan
+Sumber daya berikut memberikan informasi lebih lanjut tentang topik dalam modul ini atau terkait dengan modul ini.
+
+* [Bangun solusi hebat dengan Microsoft Azure Well-Architected Framework](https://learn.microsoft.com/en-us/learn/paths/azure-well-architected-framework/) adalah kursus Microsoft Learn yang memperkenalkan Anda pada Microsoft Azure Well-Architected Framework.
 
