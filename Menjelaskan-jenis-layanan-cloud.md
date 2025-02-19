@@ -65,3 +65,6 @@ Beberapa skenario umum untuk SaaS adalah:
 * Email dan perpesanan.
 * Aplikasi produktivitas bisnis.
 * Pelacakan keuangan dan pengeluaran.
+
+![image](https://github.com/user-attachments/assets/c89a8349-acb3-4780-98dc-5de4600c2a71)
+
