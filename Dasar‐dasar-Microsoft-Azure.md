@@ -152,8 +152,26 @@ Dengan kata lain, komputasi awan adalah cara untuk menyewa daya komputasi dan pe
 
 Alih-alih memelihara CPU dan penyimpanan di pusat data Anda, Anda menyewanya untuk waktu yang Anda butuhkan. Penyedia cloud menangani pemeliharaan infrastruktur yang mendasarinya untuk Anda. Cloud memungkinkan Anda memecahkan tantangan bisnis terberat dengan cepat dan menghadirkan solusi mutakhir bagi pengguna Anda.
 
+## Ringkasan
 
+Dalam modul ini, Anda belajar tentang konsep cloud umum. Anda mulai dengan hal-hal seperti hanya memahami apa itu komputasi awan. Anda juga belajar tentang model tanggung jawab bersama dan bagaimana Anda dan penyedia cloud Anda berbagi tanggung jawab untuk menjaga keamanan informasi Anda di cloud. Anda secara singkat membahas perbedaan antara model cloud (publik, privat, hibrida, dan multicloud). Kemudian, Anda menyimpulkan dengan unit tentang bagaimana cloud mengalihkan pengeluaran TI dari biaya modal ke biaya operasional.
 
+### Tujuan pembelajaran
+Anda sekarang seharusnya dapat:
+
+* Tentukan komputasi awan.
+* Jelaskan model tanggung jawab bersama.
+* Tentukan model cloud, termasuk publik, privat, dan hibrida.
+* Identifikasi kasus penggunaan yang sesuai untuk setiap model cloud.
+* Jelaskan model berbasis konsumsi.
+* Bandingkan model harga cloud.
+
+## Sumber daya tambahan
+Sumber daya berikut memberikan informasi lebih lanjut tentang topik dalam modul ini atau terkait dengan modul ini.
+
+* [Model tanggung jawab bersama](https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility) Model tanggung jawab bersama adalah pembagian tanggung jawab untuk cloud antara Anda dan penyedia cloud Anda.
+* [Pengantar Azure VMware Solution](https://learn.microsoft.com/en-us/learn/modules/intro-azure-vmware-solution/) adalah kursus Microsoft Learn yang mendalami Azure VMware Solution.
+* [Pengantar layanan cloud hibrid Azure](https://learn.microsoft.com/en-us/learn/modules/intro-to-azure-hybrid-services/) adalah kursus Microsoft Learn yang menjelaskan cloud hibrid secara lebih rinci.
 
 
 
