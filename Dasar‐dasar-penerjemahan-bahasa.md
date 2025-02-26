@@ -87,6 +87,13 @@ Dalam latihan ini, uji kemampuan Azure AI Translator di portal Microsoft Azure. 
 
 Untuk menyelesaikan lab ini, Anda memerlukan [langganan Azure](https://azure.microsoft.com/free) di mana Anda memiliki akses administratif.
 
+![image](https://github.com/user-attachments/assets/e1c50333-5a66-46f6-8200-d151732c9cf7)
 
+## Ringkasan
 
+Kemampuan untuk mengotomatiskan terjemahan antar bahasa membantu menghilangkan hambatan kolaborasi lintas batas budaya dan geografis.
+
+Azure AI Translator dan Azure AI Speech menyediakan kecerdasan berbasis cloud untuk mendukung terjemahan teks dan ucapan, memungkinkan berbagai skenario untuk terjemahan real-time dan proses batch.
+
+Anda dapat mengetahui selengkapnya tentang penggunaan layanan ini untuk terjemahan di [dokumentasi Azure AI Translator](https://learn.microsoft.com/en-us/azure/ai-services/translator) dan [dokumentasi Azure AI Ucapan](https://learn.microsoft.com/en-us/azure/ai-services/speech-service).
 
