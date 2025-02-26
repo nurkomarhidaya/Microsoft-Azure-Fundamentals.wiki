@@ -83,10 +83,11 @@ Jika Anda puas dengan hasil dari pelatihan dan pengujian, Anda dapat menerbitkan
 Aplikasi klien dapat menggunakan model dengan menyambungkan ke titik akhir untuk sumber daya prediksi, menentukan kunci autentikasi yang sesuai; dan kirimkan input pengguna untuk mendapatkan maksud dan entitas yang diprediksi. Prediksi dikembalikan ke aplikasi klien, yang kemudian dapat mengambil tindakan yang sesuai berdasarkan maksud yang diprediksi.
 
 
+## Latihan - Gunakan Pemahaman Bahasa Percakapan dengan Language Studio
 
+Jika Anda memiliki langganan Azure, Anda dapat menggunakan [Language Studio](https://language.cognitive.azure.com/) untuk menjelajahi kemampuan Azure AI Language.
 
-
-
+Jika belum memilikinya, Anda dapat [mendaftar untuk langganan Azure](https://azure.microsoft.com/free), yang mencakup kredit gratis selama 30 hari pertama.
 
 
 
