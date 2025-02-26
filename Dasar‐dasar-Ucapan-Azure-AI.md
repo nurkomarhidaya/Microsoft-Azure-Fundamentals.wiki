@@ -108,4 +108,5 @@ Jika Anda memiliki langganan Azure, Anda dapat menggunakan [portal Azure AI Foun
 
 Jika belum memilikinya, Anda dapat [mendaftar untuk langganan Azure](https://azure.microsoft.com/free), yang mencakup kredit gratis selama 30 hari pertama.
 
+https://learn.microsoft.com/en-us/azure/ai-studio/
 
