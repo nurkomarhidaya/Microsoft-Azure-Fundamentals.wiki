@@ -89,7 +89,21 @@ Jika Anda memiliki langganan Azure, Anda dapat menggunakan [Language Studio](htt
 
 Jika belum memilikinya, Anda dapat [mendaftar untuk langganan Azure](https://azure.microsoft.com/free), yang mencakup kredit gratis selama 30 hari pertama.
 
+![image](https://github.com/user-attachments/assets/3713fe1c-4dde-4db8-8c8d-5d3851d198b5)
 
+## Ringkasan
+
+Singkatnya, Anda dapat menggunakan pemahaman bahasa percakapan (CLU) untuk membangun model yang memprediksi maksud dan entitas dari ucapan bahasa alami. Aplikasi klien kemudian dapat menggunakan model terlatih ini untuk merespons input pengguna bahasa alami
+
+Dua hal utama dari modul ini adalah konsep inti CLU (ucapan, niat, dan entitas) dan cara memulai fitur CLU Azure AI Language. Anda dapat menggunakan fitur CLU Azure AI Languages untuk menentukan entitas dan maksud dalam ucapan, dan melatih model bahasa untuk memprediksi maksud dan entitas dari input pengguna.
+
+Anda mengetahui bahwa Anda dapat menggunakan sumber daya Azure AI Language untuk penulisan dan prediksi, atau sumber daya layanan Azure AI untuk membuat prediksi. Selain itu, latihan ini mengajarkan Anda cara menggunakan antarmuka berbasis web Language Studio untuk membuat dan mengelola aplikasi CLU.
+
+Bacaan lebih lanjut:
+
+* [Dokumentasi Azure AI Language dan CLU](https://learn.microsoft.com/en-us/azure/ai-services/language-service/conversational-language-understanding/overview).
+* [Apa itu layanan Azure AI?](https://learn.microsoft.com/en-us/azure/ai-services/what-are-ai-services)
+* [Mulai menggunakan Language Studio](https://learn.microsoft.com/en-us/azure/ai-services/language-service/language-studio)
 
 
 
