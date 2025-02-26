@@ -110,3 +110,15 @@ Jika belum memilikinya, Anda dapat [mendaftar untuk langganan Azure](https://azu
 
 https://learn.microsoft.com/en-us/azure/ai-studio/
 
+![image](https://github.com/user-attachments/assets/7b16a6c8-e135-4ba2-ab37-17b173e7c962)
+
+## Ringkasan
+
+Dalam modul ini, Anda belajar tentang dua aspek utama teknologi suara: pengenalan suara dan sintesis. Pengenalan suara melibatkan konversi kata-kata yang diucapkan menjadi data, sering ditranskripsikan menjadi teks, menggunakan model akustik dan model bahasa. Teks ini dapat digunakan untuk berbagai tujuan seperti teks tertutup, transkrip, dikte catatan otomatis, dan pemrosesan input pengguna. Sintesis ucapan, di sisi lain, adalah tentang menyuarakan data, biasanya dengan mengubah teks menjadi ucapan. Ucapan yang disintesis dapat digunakan untuk menghasilkan respons lisan, membuat menu suara, membaca email atau teks dengan lantang, dan menyiarkan pengumuman. Anda juga belajar tentang layanan AI Speech Microsoft Azure, yang menyediakan kemampuan pengenalan dan sintesis ucapan melalui fitur seperti API Speech to Text dan Text to Speech.
+
+Kesimpulan utama dari modul ini adalah fungsionalitas layanan Azure AI Speech. API Ucapan ke Teks memungkinkan transkripsi audio secara real-time atau batch ke dalam teks, menggunakan model berdasarkan Model Bahasa Universal yang dilatih oleh Microsoft. Ini dapat digunakan untuk transkripsi waktu nyata selama presentasi atau demo, atau untuk transkripsi batch dari file audio yang disimpan. Text to Speech API mengubah input teks menjadi ucapan yang dapat didengar, yang dapat disesuaikan dengan suara, bahasa, dan pengucapan regional yang berbedaAzure AI Speech adalah alat serbaguna yang dapat diakses melalui berbagai platform seperti Azure AI Speech Studio, Azure AI Studio, Command Line Interface (CLI), REST API, dan Software Development Kit (SDK).
+
+
+
+
+
